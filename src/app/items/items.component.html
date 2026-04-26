@@ -1,0 +1,6 @@
+@for (item of items; track $index) {
+    <span class="flex items-center">
+        <img [src]="item.image_url" [alt]="`${item.name}`" />
+            <span>{{item.name}}</span>
+    </span>
+}
